@@ -1,0 +1,58 @@
+// Three hand-built coastal maps. Terrain letters are defined in config.js.
+// Each map ends: clear the drowned host to advance; clear the third to win the coast.
+export const MAPS = [
+  {
+    name: 'I · Saltmarsh Gate',
+    objective: 'Defeat the drowned host at the gate',
+    intro: 'The tide took the gatehouse at dawn. Take it back, tile by tile.',
+    grid: [
+      '....rr....~~',
+      '.^^..rr..#~~',
+      '.^^....r....',
+      '....##......',
+      '..r.##..e...',
+      '..r.....e.B.',
+      '....~~......',
+      '.B..~~..rr..',
+      '....~~..rr..',
+    ],
+    wardens: [['knight', 1, 4, 'Bram'], ['archer', 0, 2, 'Sella'], ['pyro', 0, 6, 'Ivo'], ['tide', 2, 7, 'Maren']],
+    foes: [['husk', 8, 3], ['husk', 9, 5], ['spitter', 10, 2], ['husk', 10, 6], ['wraith', 11, 4], ['husk', 7, 7]],
+  },
+  {
+    name: 'II · The Ember Causeway',
+    objective: 'Cross the causeway — vents burn friend and foe alike',
+    intro: 'A stone spine over black water, lit by vents that never cool. Shove them in.',
+    grid: [
+      '~~....^^..~~',
+      '~~..r.^^.#~~',
+      '....r....#..',
+      '.e...##.....',
+      '.....##..e..',
+      '..B......e..',
+      '....~~......',
+      '.^^.~~..rr..',
+      '.^^....rr.~~',
+    ],
+    wardens: [['knight', 1, 4, 'Bram'], ['archer', 1, 7, 'Sella'], ['pyro', 0, 5, 'Ivo'], ['tide', 0, 3, 'Maren']],
+    foes: [['husk', 7, 3], ['brute', 9, 4], ['spitter', 10, 1], ['spitter', 11, 6], ['wraith', 8, 7], ['husk', 10, 5], ['husk', 6, 6]],
+  },
+  {
+    name: 'III · Throne of the Drowned Coast',
+    objective: 'Slay the Tide Tyrant and its court',
+    intro: 'It sits where the harbour bell fell. The red tiles are its slam — step out, then strike.',
+    grid: [
+      '.^^..rr...~~',
+      '.^^..#....~~',
+      '.....#..r...',
+      '..e......e..',
+      '....B..B....',
+      '..r......r..',
+      '....##......',
+      '.~~.##..^^..',
+      '.~~.....^^..',
+    ],
+    wardens: [['knight', 1, 4, 'Bram'], ['archer', 0, 1, 'Sella'], ['pyro', 0, 7, 'Ivo'], ['tide', 1, 6, 'Maren']],
+    foes: [['tyrant', 9, 4], ['brute', 8, 2], ['wraith', 10, 6], ['spitter', 11, 3], ['husk', 7, 5], ['husk', 7, 3], ['wraith', 11, 7]],
+  },
+];
